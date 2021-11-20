@@ -24,4 +24,5 @@ done > out6.txt
 Explanation:
 1. `-l` output is filename not fileline
 2. `$()` run another grep and output to first grep
+3. Note the two `< <()` for the second version, the `<(COMMAND)` is called process substitution. It makes the output of the COMMAND appear like a file. Then, we redirect the file to standard input using the < FILE. 
 
