@@ -6,3 +6,7 @@ while read line; do
 cat $line
 done < $filename > output3.txt
 ```
+
+`$ while read line; do echo $line; done < company.txt`
+
+Ref: https://linuxhint.com/read_file_line_by_line_bash/
