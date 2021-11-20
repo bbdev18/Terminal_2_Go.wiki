@@ -21,3 +21,7 @@ done > out6.txt
 
 ```
 
+Explanation:
+1. `-l` output is filename not fileline
+2. `$()` run another grep and output to first grep
+
