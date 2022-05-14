@@ -53,7 +53,18 @@ git remote add origin git@github.com:bbdev18/sebowatest.git
 
 7. `git remote -v`
 
-## Troubleshooting
+# Setup .gitignore
+
+You can ignore files and directories:
+
+# all log files will be ignored
+logs/
+# ignore this file
+db.sqlite3
+# ignore all files with this type
+*.pyc
+
+# Troubleshooting
 
 The following will require a username and password each time:
 
