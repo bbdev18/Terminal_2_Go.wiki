@@ -33,6 +33,8 @@ git clone ssh_clone_address
 
 Do the following:
 
+0. Create repo in github
+
 1. `git init`
 
 2. `git status`
