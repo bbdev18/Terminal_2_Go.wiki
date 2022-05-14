@@ -3,6 +3,7 @@ Assuming:
 2. ssh keys have been setup (ssh-keygen copy id_rsa.pub to github account)
 3. git is installed `sudo apt-get install git`
 
+!!! EASIER - ALWAYS CREATE A NEW REPO ON GITHUB FIRST RATHER THAN CONNECTING LOCAL REPO TO GITHUB !!!
 
 # New Repository
 
