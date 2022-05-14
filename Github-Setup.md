@@ -44,18 +44,14 @@ Do the following:
 4. Connect to repo:
 
 ```
-git remote add git@github.com:bbdev18/sebowatest.git
+git remote add origin git@github.com:bbdev18/sebowatest.git
 ```
 
 5. `git commit -m "comment"`
 
-6. Do `git push`
+6. Do `git push --set-upstream origin master`
 
-Or if that does not work:
-
-6.1 
-
-`git push --set-upstream origin master`
+7. `git remote -v`
 
 ## Troubleshooting
 
