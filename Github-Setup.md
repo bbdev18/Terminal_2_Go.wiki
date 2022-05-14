@@ -1,9 +1,8 @@
-Assuming a Github account has been setup already and ssh keys have been setup (ssh-keygen copy id_rsa.pub to github account)
+Assuming:
+1. A Github account has been setup already 
+2. ssh keys have been setup (ssh-keygen copy id_rsa.pub to github account)
+3. git is installed `sudo apt-get install git`
 
-Check `git config -l` if it has been setup, if not do:
-
-git config --global user.name username
-git config --global user.email email@address.com
 
 # New Repository
 
@@ -31,11 +30,58 @@ git clone ssh_clone_address
 
 # Existing Repository
 
+Do the following:
+
+1. `git init`
+
+2. `git status`
+
+3. `git add .`
+
+4. Connect to repo:
+
+```
+git remote add git@github.com:bbdev18/sebowatest.git
+```
+
+5. `git commit -m "comment"`
+
+6. Do `git push`
+
+Or if that does not work:
+
+6.1 
+
+`git push --set-upstream origin master`
+
+## Troubleshooting
+
+The following will require a username and password each time:
+
+```
 git remote add https://github.com/bbdev18/sebowatest.git
+```
 
-won't work
-git push origin master 
+1. If it asks for username and password:
 
-git push --set-upstream origin master
+check:
+
+The following might not be necessary if you are using ssh properly (check):
+
+```
+Check `git config -l` if it has been setup, if not do:
+
+git config --global user.name username
+git config --global user.email email@address.com
+```
+
+edit `repo_home/.git/config`
+
+```
+[remote "origin"]
+        url = git@gitlab.com:myaccount/myrepo.git
+        # url = https://myaccount@gitlab.com/myaccount/myrepo.git
+        fetch = +refs/heads/*:refs/remotes/origin/*
+```
 
 
